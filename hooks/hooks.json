@@ -1,0 +1,49 @@
+{
+  "description": "Tells the agent to read the current decisions and work in Symbrel, and reminds it once to record its work before it ends.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/work.sh\" start",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit|apply_patch|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/work.sh\" changed",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*__report_work",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/work.sh\" recorded",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/work.sh\" stop",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
