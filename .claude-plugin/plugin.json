@@ -1,7 +1,7 @@
 {
   "name": "symbrel",
   "displayName": "Symbrel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Work from your company's current decisions. Claude reads them before it starts, flags conflicts, and proposes changes that a person approves.",
   "author": {
     "name": "Symbrel",

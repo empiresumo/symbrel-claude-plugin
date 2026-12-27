@@ -12,12 +12,12 @@ Symbrel keeps your company's decisions in one place, each with its own version a
 
 ## What is included
 
-| Skill             | What it does                                                                                 |
-| ----------------- | -------------------------------------------------------------------------------------------- |
-| `check-decisions` | Reads the current decisions for your project and points out conflicts and past versions      |
-| `record-decision` | Turns a decision you have made into a decision request (DR) for a person to review           |
-| `settle-decision` | Approves a DR when you order it by name, if the owner has allowed this for your connection   |
-| `realign-work`    | Finds work that relies on a decision that has changed, and brings it up to date              |
+| Skill             | What it does                                                                            |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| `check-decisions` | Reads the current decisions for your project and points out conflicts and past versions |
+| `record-decision` | Turns a decision you have made into a decision request (DR) for a person to review      |
+| `settle-decision` | Approves a DR when you tell it to, if the owner has allowed this for your connection    |
+| `realign-work`    | Finds work that relies on a decision that has changed, and brings it up to date         |
 
 The plugin also connects Claude to the Symbrel MCP server at `https://symbrel.com/mcp`.
 
@@ -30,7 +30,7 @@ The plugin also connects Claude to the Symbrel MCP server at `https://symbrel.co
 
 ## Who decides
 
-A decision request changes nothing until an authorized person approves it. Approving from the chat is off by default. The workspace owner turns it on for each connection, and Claude may then approve a request only when you tell it to and name it.
+A decision request changes nothing until an authorized person approves it. Approving from the chat is off by default. The workspace owner turns it on for each connection, and Claude may then approve a request only when you tell it to, by naming the request or by clearly saying yes when Claude asks about it.
 
 ## Data and permissions
 
