@@ -1,0 +1,15 @@
+{
+  "name": "symbrel",
+  "displayName": "Symbrel",
+  "version": "0.1.0",
+  "description": "Work from your company's current decisions. Claude reads them before it starts, flags conflicts, and proposes changes that a person approves.",
+  "author": {
+    "name": "Symbrel",
+    "email": "hello@symbrel.com",
+    "url": "https://symbrel.com"
+  },
+  "homepage": "https://symbrel.com/about",
+  "privacyPolicyUrl": "https://symbrel.com/privacy",
+  "license": "MIT",
+  "keywords": ["decisions", "policies", "governance", "team-context", "version-control"]
+}

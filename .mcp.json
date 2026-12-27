@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "symbrel": {
+      "type": "http",
+      "url": "https://symbrel.com/mcp"
+    }
+  }
+}
