@@ -34,8 +34,7 @@ A decision request changes nothing until an authorized person approves it. Appro
 
 ## Data and permissions
 
-- The plugin contains instructions, one server address and one small shell script, `hooks/work.sh`. It installs no packages.
-- In Claude Code, that script runs through local hooks when a session starts, after Claude edits a file or runs a shell command, and when Claude is about to finish. It tells Claude to read your decisions, and reminds it once to record its work if something changed. It looks at the details of the step it runs after, does not open your files, sends nothing anywhere, and keeps only empty marker files, which it clears after seven days.
+- The plugin contains instructions and one server address. It runs no scripts or hooks and installs no packages.
 - Claude sends Symbrel what its tools need: the project it is reading, the text of a request or comment, the words you used to approve a request, and, for work that relies on your decisions, a task title and a short report of what is done, what is left and a link. It does this without asking each time. It does not send your files or the whole conversation.
 - Symbrel returns only the projects you authorized. You can disconnect Claude at any time in Symbrel, under Agents & tasks.
 - Do not put passwords, keys or sensitive personal data in a decision.
