@@ -35,7 +35,7 @@ A decision request changes nothing until an authorized person approves it. Appro
 ## Data and permissions
 
 - The plugin contains instructions and one server address. It runs no scripts or hooks and installs no packages.
-- Claude sends Symbrel what its tools need: the project it is reading, the text of a request or comment, the words you used to approve a request, and, for work that relies on your decisions, a task title and a short report of what is done, what is left and a link. It does this without asking each time. It does not send your files or the whole conversation.
+- Claude sends Symbrel what its tools need: the project it is reading, the text of a request or comment, the words you used to approve a request, and, only after you say yes, a task title and a short report of what is done, what is left and a link. Claude asks once per session before it records any work, and people with access to that project in Symbrel can see the report. It does not send your files or the whole conversation.
 - Symbrel returns only the projects you authorized. You can disconnect Claude at any time in Symbrel, under Agents & tasks.
 - Do not put passwords, keys or sensitive personal data in a decision.
 
