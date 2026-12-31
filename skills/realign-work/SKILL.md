@@ -1,6 +1,6 @@
 ---
 name: realign-work
-description: Finds and updates work that relies on a Symbrel decision that has changed. Use when the user asks what changed, whether work is still valid after a decision changed, or to track a task against the decisions it depends on.
+description: Finds and updates work that relies on a Symbrel decision that has changed. Use when the user asks what changed, which work is out of date after a decision changed, or to track a task against the decisions it depends on.
 ---
 
 # Realign work with the current decisions

@@ -1,6 +1,6 @@
 ---
 name: record-decision
-description: Opens a decision request in Symbrel for a decision the user has made. Use when the user asks to record, save or change a company decision or policy, or clearly commits to a lasting one ("from now on", "we've decided"). Not for ideas, questions or brainstorming.
+description: Records a decision in your team's decision log in Symbrel, as a request that a person approves. Use when the user asks to log, record, save or change a company decision or policy, or clearly commits to a lasting one ("from now on", "we've decided"). Not for ideas, questions or brainstorming.
 ---
 
 # Record a decision
