@@ -1,6 +1,6 @@
 ---
 name: check-decisions
-description: Reads the company's current decisions in Symbrel. Use before planning, pricing, product, policy or architecture work for a company that uses Symbrel, when the user asks what was decided or why, or when a request may contradict an earlier decision.
+description: Reads your team's decision log in Symbrel, which holds the company's current decisions and policies. Use before planning, pricing, product, policy or architecture work for a company that uses Symbrel, when the user asks what was decided, why or since when, or when a request may contradict an earlier decision.
 ---
 
 # Check the current decisions

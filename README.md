@@ -1,6 +1,6 @@
 # Symbrel for Claude
 
-Symbrel keeps your company's decisions in one place, each with its own version and history. This plugin connects Claude to them, so Claude works from what your company has actually decided and not from an old chat.
+Symbrel is a shared decision log for teams that work with AI. It keeps your company's decisions in one place, each with its own version and history, and a person approves every change. This plugin connects Claude to them, so Claude works from what your company has actually decided and not from an old chat.
 
 ## What you can ask
 
@@ -9,6 +9,8 @@ Symbrel keeps your company's decisions in one place, each with its own version a
 - "We've decided to stop offering refunds after 30 days. Record it."
 - "Why do we charge 49, and since when?"
 - "Settle DR-12."
+- "What did we decide about pricing, and who approved it?"
+- "Log this: we only ship on Tuesdays from now on."
 
 ## What is included
 
@@ -23,7 +25,7 @@ The plugin also connects Claude to the Symbrel MCP server at `https://symbrel.co
 
 ## Get started
 
-1. You need a Symbrel workspace. Symbrel is a limited preview: write to hello@symbrel.com for access.
+1. Create a free workspace at https://symbrel.com/login?new=1. Symbrel is in limited preview.
 2. Install the plugin and connect the `symbrel` server. In Claude Code, run `/mcp` and choose it.
 3. Sign in to Symbrel in the browser and choose what Claude may read. There is no key or token to copy.
 4. Ask Claude: "Which Symbrel projects can you see?"

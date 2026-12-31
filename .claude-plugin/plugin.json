@@ -1,8 +1,8 @@
 {
   "name": "symbrel",
   "displayName": "Symbrel",
-  "version": "0.2.2",
-  "description": "Work from your company's current decisions. Claude reads them before it starts, flags conflicts, and proposes changes that a person approves.",
+  "version": "0.2.3",
+  "description": "Your team's shared decision log. Claude checks what was already decided before it starts, flags conflicts, and proposes changes that a person approves.",
   "author": {
     "name": "Symbrel",
     "email": "hello@symbrel.com",
@@ -13,9 +13,13 @@
   "license": "MIT",
   "keywords": [
     "decisions",
+    "decision-log",
+    "team-alignment",
+    "company-context",
+    "shared-memory",
+    "approvals",
     "policies",
     "governance",
-    "team-context",
     "version-control"
   ]
 }
